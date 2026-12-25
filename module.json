@@ -4,8 +4,7 @@
   "version": "#{VERSION}#",
   "compatibility": {
     "minimum": "12",
-    "verified": "13.346",
-    "maximum": "13"
+    "verified": "14.371"
   },
   "relationships": {
     "systems": [
@@ -14,7 +13,7 @@
         "type": "system",
         "compatibility": {
           "minimum": "6.1.0",
-          "verified": "7.2.3"
+          "verified": "8.7.2"
         }
       }
     ]
